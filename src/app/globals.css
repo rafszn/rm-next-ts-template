@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* set your custom colors */
+  --kola-coral: #ea580c;
+  --kola-deep: #0a2a18;
+  --kola-cream: #fdfaf3;
+  --kola-char: #0f1115;
+
+  /* light mode */
+  --background: var(--kola-cream);
+  --foreground: var(--kola-char);
+}
+
+.dark {
+  /* dark mode */
+  --background: var(--kola-char);
+  --foreground: var(--kola-cream);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* kola colors */
+  --color-kola-coral: var(--kola-coral);
+  --color-kola-deep: var(--kola-deep);
+  --color-kola-cream: var(--kola-cream);
+  --color-kola-char: var(--kola-char);
+
+  /* kola fonts */
+  --font-general-sans: var(--font-general-sans);
+  --font-satoshi: var(--font-satoshi);
+}
+
+html,
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-general-sans);
+}
