@@ -1,5 +1,5 @@
 import { HttpError } from "./client";
-import { getAuthHeaders } from "@/library/getHeaders";
+import { getAuthHeaders } from "@/library/http/getHeaders";
 
 const BASE_URL = process.env.API_BASE_URL;
 

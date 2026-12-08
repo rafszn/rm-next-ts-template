@@ -19,5 +19,6 @@ This template provides a clean Next.js TypeScript setup by RM Studios.
 - Custom not-found page
 - Image domain configuration
 - ESLint setup
+- AGENTS.md
 
 Do remember to add .env to the .gitignore file after cloning.
